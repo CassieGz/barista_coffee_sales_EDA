@@ -61,7 +61,7 @@ Análisis exploratorio exhaustivo sobre datos de ventas de una cadena de cafeter
 ```
 📁 coffee-shop-eda
 ├── barista_eda.py                  ← Script de análisis completo
-├── barista_coffee_sales_data.csv   ← Dataset original
+├── barista_coffee_sales_data_for_eda.csv   ← Dataset original
 ├── enunciado.pdf                   ← Consigna del trabajo práctico
 ├── informe_parcial.pdf             ← Informe académico detallado
 ├── img/                            ← Gráficos generados en el Script

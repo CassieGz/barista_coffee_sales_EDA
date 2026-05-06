@@ -26,13 +26,13 @@ Análisis exploratorio exhaustivo sobre datos de ventas de una cadena de cafeter
 
 ## 🛠️ Proceso de limpieza
 
-| Problema                                       | Decisión tomada                                                                            |
-| ---------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| 24.766 nulos en `promo_type`                   | Imputación por moda (BOGO) para registros con promo; nuevo valor "Sin promo" para el resto |
-| Inconsistencia en `total_amount`               | Conservación de datos + análisis mediante variables derivadas                              |
-| Columnas temporales separadas                  | Unificación en `order_datetime` + creación de `year` y `month`                             |
-| Valores no estandarizados en `customer_gender` | Normalización: Female → F, Male → M                                                        |
-| 6 columnas object                              | Conversión a tipo `category` para optimización de memoria                                  |
+| Problema | Decisión tomada |
+|---|---|
+| 24.766 nulos en `promo_type` | Imputación por moda (BOGO) para registros con promo; nuevo valor "Sin promo" para el resto |
+| Inconsistencia en `total_amount` | Conservación de datos + análisis mediante variables derivadas |
+| Columnas temporales separadas | Unificación en `order_datetime` + creación de `year` y `month` |
+| Valores no estandarizados en `customer_gender` | Normalización: Female → F, Male → M |
+| 6 columnas object | Conversión a tipo `category` para optimización de memoria |
 
 ---
 
@@ -60,14 +60,16 @@ Análisis exploratorio exhaustivo sobre datos de ventas de una cadena de cafeter
 
 ```
 📁 coffee-shop-eda
-├── barista_eda.py                  ← Script de análisis completo
+├── barista_eda.ipynb               ← Notebook interactivo con outputs y gráficos visibles
+├── barista_eda.py                  ← Script original
 ├── barista_coffee_sales_data_for_eda.csv   ← Dataset original
 ├── enunciado.pdf                   ← Consigna del trabajo práctico
 ├── informe_parcial.pdf             ← Informe académico detallado
-├── img/                            ← Gráficos generados en el Script
-│
+├── img/                            ← Gráficos generados en el script
 └── README.md                       ← Este archivo
 ```
+
+> El archivo `.ipynb` es una conversión del script original a formato Jupyter Notebook, lo que permite visualizar el código junto a sus outputs y gráficos directamente en GitHub sin necesidad de ejecutarlo.
 
 ---
 
